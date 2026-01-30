@@ -1,16 +1,38 @@
-## Hi there 👋
+ Hi, I'm Abdul Moiz 👋
 
-<!--
-**amk11-k/amk11-k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Graduate  
+🧪 QA Intern  
+🔐 Aspiring Cybersecurity Professional  
 
-Here are some ideas to get you started:
+I have hands-on experience in **manual testing, quality assurance, and secure software concepts**, gained through academic projects and real-world industry exposure. My work focuses on delivering **reliable, accessible, and well-tested software systems**, including accessibility solutions, POS systems, and medical e-commerce platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+🚀 Featured Projects
+
+📱 Path Vision
+Accessibility-focused mobile application for visually impaired users, featuring voice-guided navigation, object detection, and obstacle avoidance to support safe and independent mobility.
+
+ 🧪 Miral POS
+End-to-end QA testing of a restaurant POS system in Bahrain, covering functional, regression, smoke, and UAT testing with complete testing deliverables.
+
+🏥 Safco Dental Website
+QA internship project for a US-based medical equipment e-commerce platform, focusing on functional validation, regression testing, and cross-browser compatibility.
+
+
+
+🛠 Skills & Tools
+- Manual Testing & QA Processes  
+- Test Case Design & Bug Reporting  
+- Functional, Regression, Smoke & UAT Testing  
+- Jira  
+- SDLC & STLC Fundamentals  
+- Cybersecurity Basics  
+
+
+
+🎯 Career Focus
+- Quality Assurance & Software Testing  
+- Cybersecurity (Blue Team / Application Security)  
+- Secure, Accessible, and High-Quality Software Systems  
+
